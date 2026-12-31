@@ -12,7 +12,7 @@ In an addon's `build.gradle.kts`, after the `plugins { }` block (which must appl
 group = "…"
 description = "…"
 
-apply(from = "https://raw.githubusercontent.com/Slimefun5/gradle/stable/slimefun-addon.gradle")
+apply(from = "https://raw.githubusercontent.com/Slimefun5/gradle/main/slimefun-addon.gradle")
 ```
 
 `slimefun-addon.gradle` provides the version scheme (+ `-UNOFFICIAL`/`-EXPERIMENTAL`/`artifact_version`
